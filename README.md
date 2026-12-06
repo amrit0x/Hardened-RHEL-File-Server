@@ -60,6 +60,3 @@ in the evidence directory.
 - SELinux security configuration
 - Secure remote access
 
-## Project Status
-
-Currently under development.
